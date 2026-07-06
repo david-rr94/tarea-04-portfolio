@@ -1,0 +1,39 @@
+@use "../abstracts/variables" as *;
+
+//Base Typography:
+
+body {
+  font-family: $font-primary;
+  font-size: $font-size-body-l;
+  font-weight: $font-weight-medium;
+  line-height: $line-height-body-l;
+  color: $color-white;
+  background-color: $color-black;
+}
+
+//Headings:
+.heading-xl {
+  font-size: $font-size-heading-xl;
+  font-weight: $font-weight-bold;
+  line-height: $line-height-heading-xl;
+  letter-spacing: $letter-spacing-heading-xl;
+}
+
+.heading-l {
+  font-size: $font-size-heading-l;
+  font-weight: $font-weight-bold;
+  line-height: $line-height-heading-l;
+  letter-spacing: $letter-spacing-heading-l;
+}
+
+.heading-m {
+  font-size: $font-size-heading-m;
+  font-weight: $font-weight-bold;
+  line-height: $line-height-heading-m;
+}
+
+.body-l {
+  font-size: $font-size-body-l;
+  font-weight: $font-weight-medium;
+  line-height: $line-height-body-l;
+}
