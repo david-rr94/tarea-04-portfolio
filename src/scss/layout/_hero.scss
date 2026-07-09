@@ -1,0 +1,54 @@
+@use "../abstracts/variables" as *;
+@use "../abstracts/mixins" as *;
+
+.hero {
+  .container {
+    padding-inline: 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  &__picture {
+    width: 50%;
+    margin-bottom: 40px;
+    background: linear-gradient(
+      to bottom,
+      rgba(36, 36, 36, 0),
+      rgba(36, 36, 36, 1)
+    );
+    img {
+      display: block;
+      width: 100%;
+      padding-top: 50px;
+    }
+  }
+  &__content {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    text-align: center;
+    margin-bottom: 80px;
+  }
+  &__title {
+    font-size: $font-size-heading-l;
+    font-weight: $font-weight-medium;
+    line-height: $line-height-heading-l;
+    letter-spacing: $letter-spacing-heading-m;
+    span {
+      display: block;
+    }
+  }
+  &__description {
+    color: $color-light-gray;
+    font-size: $font-size-body-m;
+    font-weight: $font-weight-medium;
+    line-height: $line-height-body-m;
+  }
+  &__button {
+    color: $color-white;
+    font-size: $font-size-body-m;
+    font-weight: $font-weight-bold;
+    line-height: $line-height-body-m;
+    letter-spacing: $letter-spacing-button;
+  }
+}

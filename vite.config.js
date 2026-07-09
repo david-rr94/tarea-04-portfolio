@@ -2,7 +2,7 @@ import { defineConfig } from "vite";
 import { resolve } from "path";
 
 export default defineConfig({
-  base: "/nombre-del-proyecto/",
+  base: "/tarea-04-portfolio/",
 
   resolve: {
     alias: {

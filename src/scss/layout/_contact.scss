@@ -1,0 +1,80 @@
+@use "../abstracts/variables" as *;
+@use "../abstracts/mixins" as *;
+
+.contact {
+  padding-inline: 16px;
+  background-color: $color-dark-gray;
+  .container {
+    padding: 60px 16px 80px;
+    border-bottom: 1px solid $color-white;
+  }
+  &__content {
+    text-align: center;
+  }
+  &__title {
+    font-size: $font-size-heading-l;
+    font-weight: $font-weight-medium;
+    line-height: $line-height-heading-l;
+    letter-spacing: $letter-spacing-heading-m;
+    padding-bottom: 20px;
+  }
+  &__description {
+    color: $color-light-gray;
+    color: $color-light-gray;
+    font-size: $font-size-body-m;
+    font-weight: $font-weight-medium;
+    line-height: $line-height-body-m;
+    padding-bottom: 50px;
+  }
+  &__form {
+    display: flex;
+    flex-direction: column;
+    gap: 49px;
+    .sr-only {
+      display: none;
+    }
+  }
+  &__input {
+    background: transparent;
+    padding-bottom: 17px;
+    padding-left: 20px;
+    border: none;
+    border-bottom: 1px solid $color-white;
+
+    color: $color-light-gray;
+    font-size: $font-size-body-m;
+    font-weight: $font-weight-medium;
+    line-height: $line-height-body-m;
+    letter-spacing: 0.222px;
+  }
+  &__textarea {
+    background: transparent;
+    padding-bottom: 17px;
+    padding-left: 20px;
+    border: none;
+    border-bottom: 1px solid $color-white;
+    width: 100%;
+    max-width: 500px;
+    height: 110px;
+
+    color: $color-light-gray;
+    color: $color-light-gray;
+    font-size: $font-size-body-m;
+    font-weight: $font-weight-medium;
+    line-height: $line-height-body-m;
+    letter-spacing: 0.222px;
+  }
+  &__button {
+    display: block;
+    max-width: max-content;
+    background: transparent;
+    border: none;
+    margin-left: auto;
+
+    color: $color-white;
+    font-size: $font-size-body-m;
+    font-weight: $font-weight-bold;
+    line-height: $line-height-body-m;
+    letter-spacing: $letter-spacing-button;
+  }
+}

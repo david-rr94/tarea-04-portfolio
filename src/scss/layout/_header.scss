@@ -1,2 +1,17 @@
 @use "../abstracts/variables" as *;
 @use "../abstracts/mixins" as *;
+
+
+.header {
+  .container {
+    padding: 16px;
+    @include flex-center;
+    flex-direction: column;
+    gap: 20px;
+
+  }
+  &__nav{
+    display: flex;
+    gap: 35px;
+  }
+}

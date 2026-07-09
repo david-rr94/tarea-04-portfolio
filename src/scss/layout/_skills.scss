@@ -1,0 +1,29 @@
+@use "../abstracts/variables" as *;
+@use "../abstracts/mixins" as *;
+
+.skills {
+  padding-inline: 16px;
+  .container {
+    padding-block: 40px;
+    text-align: center;
+    border-top: 1px solid $color-white;
+    border-bottom: 1px solid $color-white;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+  .skill {
+    &__title {
+      font-size: $font-size-heading-m;
+      font-weight: $font-weight-bold;
+      line-height: $line-height-heading-l;
+      letter-spacing: $letter-spacing-heading-s;
+    }
+    &__experience {
+      color: $color-light-gray;
+      font-size: $font-size-body-m;
+      font-weight: $font-weight-medium;
+      line-height: $line-height-body-m;
+    }
+  }
+}

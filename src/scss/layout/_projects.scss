@@ -1,0 +1,60 @@
+@use "../abstracts/variables" as *;
+@use "../abstracts/mixins" as *;
+
+.projects {
+  padding: 80px 16px;
+  &__header {
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 40px;
+  }
+  &__title {
+    font-size: $font-size-heading-l;
+    font-weight: $font-weight-medium;
+    line-height: $line-height-heading-l;
+    letter-spacing: $letter-spacing-heading-m;
+  }
+  &__button {
+    color: $color-white;
+    font-size: $font-size-body-m;
+    font-weight: $font-weight-bold;
+    line-height: $line-height-body-m;
+    letter-spacing: $letter-spacing-button;
+  }
+  &__grid {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    .project {
+      &__image {
+        padding-bottom: 20px;
+      }
+      //&__content {}
+      &__title {
+        font-size: $font-size-heading-s;
+        font-weight: $font-weight-bold;
+        line-height: $line-height-heading-m;
+        padding-bottom: 7px;
+      }
+      &__technologies {
+        color: $color-light-gray;
+        font-size: $font-size-body-l;
+        font-weight: $font-weight-medium;
+        line-height: $line-height-body-l;
+        word-spacing: 18px;
+        padding-bottom: 20px;
+      }
+      &__overlay {
+        display: flex;
+        gap: 32px;
+      }
+      &__link {
+        color: $color-white;
+        font-size: $font-size-body-m;
+        font-weight: $font-weight-medium;
+        line-height: $line-height-body-m;
+        letter-spacing: $letter-spacing-button;
+      }
+    }
+  }
+}

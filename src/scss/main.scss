@@ -1,13 +1,20 @@
-// Abstracts
-@use "../abstracts/variables";
-@use "../abstracts/mixins";
+//abstracts
+@use "abstracts/variables";
+@use "abstracts/mixins";
 
-// Base
-@use "../base/reset";
-@use "../base/typography";
+//base
+@use "base/reset";
+@use "base/typography";
 
-// Layout
-@use "../layout/header";
+//layout
+@use "layout/header";
+@use "layout/hero";
+@use "layout/skills";
+@use "layout/projects";
+@use "layout/contact";
+@use "layout/footer";
 
-// Components
-@use "../components/buttons";
+//components
+@use "components/buttons";
+
+//pages
