@@ -1,16 +1,27 @@
 @use "../abstracts/variables" as *;
 @use "../abstracts/mixins" as *;
 
-
 .header {
+  @include tablet {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 20;
+  }
   .container {
     padding: 16px;
     @include flex-center;
     flex-direction: column;
     gap: 20px;
-
+    @include tablet {
+      padding-block:  30px;
+      padding-inline: 32px;
+      flex-direction: row;
+      justify-content: space-between;
+    }
   }
-  &__nav{
+  &__nav {
     display: flex;
     gap: 35px;
   }

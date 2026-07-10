@@ -17,21 +17,25 @@ $font-weight-bold: 700;
 /* Font sizes */
 
 $font-size-heading-xxl: 88px;
-$font-size-heading-xl: 48px;
+$font-size-heading-xl: 72px;
 $font-size-heading-l: 40px;
 $font-size-heading-m: 32px;
 $font-size-heading-s: 24px;
 $font-size-body-l: 18px;
 $font-size-body-m: 16px;
+//Tablet
+$font-size-heading-tablet-l: 48px;
 
 /* Line heights */
 
 $line-height-heading-xxl: 88px;
-$line-height-heading-xl: 56px;
+$line-height-heading-xl: 72px;
 $line-height-heading-l: 40px;
 $line-height-heading-m: 32px;
 $line-height-body-l: 28px;
 $line-height-body-m: 26px;
+//Tablet
+$line-height-heading-tablet-l: 56px;
 
 /* Letter spacing */
 
@@ -40,6 +44,9 @@ $letter-spacing-heading-l: -1.5px;
 $letter-spacing-heading-m: -1.14px;
 $letter-spacing-heading-s: -1px;
 $letter-spacing-button: 2.286px;
+
+//Tablet
+$letter-spacing-heading-tablet-xl: -2.045px;
 
 // Spacing
 

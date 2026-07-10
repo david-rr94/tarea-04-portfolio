@@ -4,12 +4,24 @@
 .contact {
   padding-inline: 16px;
   background-color: $color-dark-gray;
+  @include tablet {
+    padding-inline: 32px;
+  }
   .container {
     padding: 60px 16px 80px;
     border-bottom: 1px solid $color-white;
+    @include tablet {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+    }
   }
   &__content {
     text-align: center;
+    @include tablet {
+      max-width: 445px;
+    }
   }
   &__title {
     font-size: $font-size-heading-l;
@@ -17,19 +29,32 @@
     line-height: $line-height-heading-l;
     letter-spacing: $letter-spacing-heading-m;
     padding-bottom: 20px;
+    @include tablet {
+      font-size: $font-size-heading-xl;
+      font-weight: $font-weight-bold;
+      line-height: $line-height-heading-xl;
+      letter-spacing: $letter-spacing-heading-tablet-xl;
+    }
   }
   &__description {
-    color: $color-light-gray;
     color: $color-light-gray;
     font-size: $font-size-body-m;
     font-weight: $font-weight-medium;
     line-height: $line-height-body-m;
     padding-bottom: 50px;
+    @include tablet {
+      font-size: $font-size-body-l;
+      font-weight: $font-weight-medium;
+      line-height: $line-height-body-l;
+    }
   }
   &__form {
     display: flex;
     flex-direction: column;
     gap: 49px;
+    @include tablet {
+      width: 445px;
+    }
     .sr-only {
       display: none;
     }
@@ -54,10 +79,8 @@
     border: none;
     border-bottom: 1px solid $color-white;
     width: 100%;
-    max-width: 500px;
     height: 110px;
 
-    color: $color-light-gray;
     color: $color-light-gray;
     font-size: $font-size-body-m;
     font-weight: $font-weight-medium;
