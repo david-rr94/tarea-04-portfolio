@@ -12,6 +12,10 @@
       padding-inline: 32px;
       align-items: start;
       padding-top: 90px;
+      @include desktop {
+        padding-block: 130px;
+        padding-inline: 165px;
+      }
     }
   }
   &__picture {
@@ -31,6 +35,10 @@
       margin: 0;
       padding-top: 100px;
       background-color: $color-dark-gray;
+      @include desktop {
+        right: 165px;
+        width: 445px;
+      }
     }
     img {
       display: block;
@@ -52,6 +60,9 @@
       text-align: start;
       gap: 0;
       z-index: 2;
+      @include desktop {
+        max-width: 750px;
+      }
     }
   }
   &__title {
@@ -65,8 +76,16 @@
       line-height: $line-height-heading-xl;
       letter-spacing: $letter-spacing-heading-tablet-xl;
       padding-bottom: 60px;
+      @include desktop {
+        font-size: $font-size-heading-xxl;
+        line-height: $line-height-heading-xxl;
+        letter-spacing: $letter-spacing-heading-xl;
+      }
       span {
         display: block;
+        @include desktop {
+          display: inline;
+        }
       }
     }
   }
@@ -79,6 +98,10 @@
       font-size: $font-size-body-l;
       line-height: $line-height-body-l;
       padding-bottom: 34px;
+      @include desktop {
+        max-width: 445px;
+        padding-bottom: 66px;
+      }
     }
   }
   &__button {
@@ -87,5 +110,10 @@
     font-weight: $font-weight-bold;
     line-height: $line-height-body-m;
     letter-spacing: $letter-spacing-button;
+    transition: color .2s;
+    &:hover {
+      color: $color-green;
+    }
   }
+
 }

@@ -6,6 +6,9 @@
   @include tablet {
     padding: 100px 32px;
   }
+  @include desktop {
+    padding: 140px 165px;
+  }
   &__header {
     display: flex;
     justify-content: space-between;
@@ -22,6 +25,11 @@
       line-height: $line-height-heading-xl;
       letter-spacing: $letter-spacing-heading-tablet-xl;
     }
+    @include desktop {
+      font-size: $font-size-heading-xxl;
+      line-height: $line-height-heading-xxl;
+      letter-spacing: $letter-spacing-heading-xl;
+    }
   }
   &__button {
     color: $color-white;
@@ -29,6 +37,10 @@
     font-weight: $font-weight-bold;
     line-height: $line-height-body-m;
     letter-spacing: $letter-spacing-button;
+    transition: color 0.2s;
+    &:hover {
+      color: $color-green;
+    }
   }
   &__grid {
     display: flex;
@@ -38,11 +50,17 @@
       display: grid;
       grid-template-columns: 1fr 1fr;
     }
+    @include desktop {
+      row-gap: 70px;
+      column-gap: 24px;
+    }
     .project {
+      @include desktop {
+        position: relative;
+      }
       &__image {
         padding-bottom: 20px;
       }
-      //&__content {}
       &__title {
         font-size: $font-size-heading-s;
         font-weight: $font-weight-bold;
@@ -60,6 +78,21 @@
       &__overlay {
         display: flex;
         gap: 32px;
+        @include desktop {
+          color: $color-green;
+          position: absolute;
+          inset: 0;
+          display: flex;
+          flex-direction: column;
+          justify-content: center;
+          align-items: center;
+          opacity: 1;
+          transition: opacity 0.3s;
+          &:hover {
+            opacity: 1;
+            visibility: visible;
+          }
+        }
       }
       &__link {
         color: $color-white;

@@ -7,8 +7,12 @@
   @include tablet {
     padding-inline: 32px;
   }
+  @include desktop {
+    padding-inline: 165px;
+  }
+
   .container {
-    padding: 60px 16px 80px;
+    padding-block: 60px 80px;
     border-bottom: 1px solid $color-white;
     @include tablet {
       display: flex;
@@ -16,11 +20,21 @@
       justify-content: center;
       align-items: center;
     }
+    @include desktop {
+      flex-direction: row;
+      align-items: start;
+      gap: 220px;
+      padding-block: 84px 100px;
+      padding-inline: 0;
+    }
   }
   &__content {
     text-align: center;
     @include tablet {
       max-width: 445px;
+    }
+    @include desktop {
+      text-align: left;
     }
   }
   &__title {
@@ -34,6 +48,12 @@
       font-weight: $font-weight-bold;
       line-height: $line-height-heading-xl;
       letter-spacing: $letter-spacing-heading-tablet-xl;
+    }
+    @include desktop {
+      font-size: $font-size-heading-xxl;
+      line-height: $line-height-heading-xxl;
+      letter-spacing: $letter-spacing-heading-xl;
+      padding-bottom: 36px;
     }
   }
   &__description {
@@ -99,5 +119,9 @@
     font-weight: $font-weight-bold;
     line-height: $line-height-body-m;
     letter-spacing: $letter-spacing-button;
+    transition: color .2s;
+    &:hover {
+      color: $color-green;
+    }
   }
 }

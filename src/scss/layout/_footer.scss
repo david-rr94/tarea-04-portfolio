@@ -2,9 +2,9 @@
 @use "../abstracts/mixins" as *;
 
 .footer {
+  background-color: $color-dark-gray;
   .container {
     padding: 40px 16px 60px 16px;
-    background-color: $color-dark-gray;
     @include flex-center;
     flex-direction: column;
     gap: 20px;
@@ -13,10 +13,20 @@
       justify-content: space-between;
       padding: 30px;
     }
+    @include desktop {
+      padding-inline: 165px;
+      padding-block: 47px 92px;
+    }
   }
   &__nav {
     display: flex;
     gap: 35px;
   }
+  &__social-link {
+    color:  $color-white;
+    transition: color .2s;
+    &:hover {
+      color: $color-green;
+    }
+  }
 }
-s
