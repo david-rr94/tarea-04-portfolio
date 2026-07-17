@@ -2,6 +2,8 @@
 @use "../abstracts/mixins" as *;
 
 .contact {
+  position: relative;
+  overflow-x: clip;
   padding-inline: 16px;
   background-color: $color-dark-gray;
   @include tablet {
@@ -9,6 +11,19 @@
   }
   @include desktop {
     padding-inline: 165px;
+  }
+  &__rings {
+    position: absolute;
+    bottom: 97px;
+    left: -40%;
+    @include tablet {
+      bottom: 27px;
+      left: -20%;
+    }
+    @include desktop {
+      bottom: 47px;
+      left: -10%;
+    }
   }
 
   .container {
@@ -69,6 +84,7 @@
     }
   }
   &__form {
+    position: relative;
     display: flex;
     flex-direction: column;
     gap: 49px;
@@ -79,7 +95,33 @@
       display: none;
     }
   }
+  &__field {
+    position: relative;
+    width: 100%;
+  }
+  &__error-icon {
+    display: none;
+    position: absolute;
+    right: 0;
+    bottom: 20px;
+  }
+  &__error {
+    display: none;
+    color: $color-error;
+    font-size: $font-size-error;
+    position: absolute;
+    right: 0;
+    bottom: -30px;
+  }
+  &__input:not(:placeholder-shown):invalid ~ .contact__error,
+  &__input:not(:placeholder-shown):invalid ~ .contact__error-icon {
+    display: block;
+  }
+  &__textarea:not(:placeholder-shown):invalid {
+    border-bottom-color: $color-error;
+  }
   &__input {
+    width: 100%;
     background: transparent;
     padding-bottom: 17px;
     padding-left: 20px;
@@ -91,6 +133,15 @@
     font-weight: $font-weight-medium;
     line-height: $line-height-body-m;
     letter-spacing: 0.222px;
+    transition: border-color 0.2s;
+    &:focus {
+      border-bottom-color: $color-green;
+      outline: none;
+    }
+
+    &:not(:placeholder-shown):invalid {
+      border-bottom-color: $color-error;
+    }
   }
   &__textarea {
     background: transparent;
@@ -106,9 +157,15 @@
     font-weight: $font-weight-medium;
     line-height: $line-height-body-m;
     letter-spacing: 0.222px;
+    transition: border-color 0.2s;
+    &:focus {
+      border-bottom-color: $color-green;
+      outline: none;
+    }
   }
   &__button {
-    display: block;
+    position: relative;
+    display: inline-block;
     max-width: max-content;
     background: transparent;
     border: none;
@@ -119,7 +176,16 @@
     font-weight: $font-weight-bold;
     line-height: $line-height-body-m;
     letter-spacing: $letter-spacing-button;
-    transition: color .2s;
+    transition: color 0.2s;
+    &::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -10px;
+
+      width: 100%;
+      border-bottom: 2px solid $color-green;
+    }
     &:hover {
       color: $color-green;
     }

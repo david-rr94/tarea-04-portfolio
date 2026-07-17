@@ -88,6 +88,12 @@
     </header>
     <main class="main">
       <section class="hero">
+        <img
+          class="hero__rings"
+          src="/src/assets/svg/bg-rings.svg"
+          alt=""
+          aria-hidden="true"
+        />
         <div class="container">
           <div class="hero__picture">
             <img
@@ -99,7 +105,7 @@
             <h1 class="hero__title">
               <span>Nice to</span>
               <span>meet you! I’m</span>
-              <span>Adam Keyes.</span>
+              <span class="hero__highlight">Adam Keyes.</span>
             </h1>
             <p class="hero__description">
               Based in the UK, I’m a front-end developer passionate about
@@ -110,6 +116,12 @@
         </div>
       </section>
       <section class="skills">
+        <img
+          class="skills__rings"
+          src="/src/assets/svg/bg-rings-right.svg"
+          alt=""
+          aria-hidden="true"
+        />
         <div class="container">
           <div class="skill">
             <h3 class="skill__title">HTML</h3>
@@ -260,6 +272,12 @@
         </div>
       </section>
       <section class="contact">
+        <img
+          class="contact__rings"
+          src="/src/assets/svg/bg-rings.svg"
+          alt=""
+          aria-hidden="true"
+        />
         <div class="container">
           <div class="contact__content">
             <h2 class="contact__title">Contact</h2>
@@ -270,32 +288,59 @@
             </p>
           </div>
           <form action="#" class="contact__form">
-            <label class="sr-only" for="name">Name</label>
-            <input
-              class="contact__input"
-              id="name"
-              name="name"
-              type="text"
-              placeholder="NAME"
-              required
-            />
-            <label class="sr-only" for="email">Email</label>
-            <input
-              class="contact__input"
-              id="email"
-              name="email"
-              type="email"
-              placeholder="EMAIL"
-              required
-            />
-            <label class="sr-only" for="message">Message</label>
-            <textarea
-              class="contact__textarea"
-              id="message"
-              name="message"
-              placeholder="MESSAGE"
-              required
-            ></textarea>
+            <div class="contact__field">
+              <label class="sr-only" for="name">Name</label>
+              <input
+                class="contact__input"
+                id="name"
+                name="name"
+                type="text"
+                placeholder="NAME"
+                required
+              />
+              <img
+                src="/src/assets/icons/icon-!.svg"
+                alt=""
+                class="contact__error-icon"
+              />
+              <small class="contact__error">Sorry, invalid format here</small>
+            </div>
+
+            <div class="contact__field">
+              <label class="sr-only" for="email">Email</label>
+              <input
+                class="contact__input"
+                id="email"
+                name="email"
+                type="email"
+                placeholder="EMAIL"
+                required
+              />
+              <img
+                src="/src/assets/icons/icon-!.svg"
+                alt=""
+                class="contact__error-icon"
+              />
+              <small class="contact__error">Sorry, invalid format here</small>
+            </div>
+
+            <div class="contact__field">
+              <label class="sr-only" for="message">Message</label>
+              <textarea
+                class="contact__textarea"
+                id="message"
+                name="message"
+                placeholder="MESSAGE"
+                required
+              ></textarea>
+              <img
+                src="/src/assets/icons/icon-!.svg"
+                alt=""
+                class="contact__error-icon"
+              />
+              <small class="contact__error">Sorry, invalid format here</small>
+            </div>
+
             <button class="contact__button" type="submit">SEND MESSAGE</button>
           </form>
         </div>

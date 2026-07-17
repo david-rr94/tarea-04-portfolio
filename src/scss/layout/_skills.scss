@@ -2,7 +2,17 @@
 @use "../abstracts/mixins" as *;
 
 .skills {
+  position: relative;
   padding-inline: 16px;
+  overflow-x: clip;
+  &__rings {
+    position: absolute;
+    width: 530px;
+    height: 129px;
+    bottom: -60px;
+    right: 0;
+    transform: translateX(120px);
+  }
   @include tablet {
     padding-inline: 32px;
   }

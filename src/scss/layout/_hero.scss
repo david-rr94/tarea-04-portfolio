@@ -2,6 +2,36 @@
 @use "../abstracts/mixins" as *;
 
 .hero {
+  position: relative;
+  overflow: hidden;
+  &__highlight {
+    position: relative;
+    display: inline-block;
+    &::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -6px;
+      width: 100%;
+      border-bottom: 4px solid $color-green;
+    }
+  }
+  &__rings {
+    position: absolute;
+    width: 530px;
+    height: 129px;
+    left: -200px;
+    top: 32px;
+    z-index: -1;
+    @include tablet {
+      left: -210px;
+      top: 86px;
+    }
+    @include desktop {
+      left: -50px;
+      top: 133px;
+    }
+  }
   .container {
     padding-inline: 16px;
     display: flex;
@@ -11,9 +41,9 @@
       position: relative;
       padding-inline: 32px;
       align-items: start;
-      padding-top: 90px;
+      padding-top: 150px;
       @include desktop {
-        padding-block: 130px;
+        padding-block: 200px;
         padding-inline: 165px;
       }
     }
@@ -26,6 +56,25 @@
       rgba(36, 36, 36, 0),
       rgba(36, 36, 36, 1)
     );
+    &::after {
+      content: "";
+      position: absolute;
+
+      width: 129px;
+      height: 129px;
+      border: 1px solid $color-white;
+      border-radius: 50%;
+
+      right: -65px;
+      top: 35%;
+      @include tablet {
+        top: 75%;
+      }
+      @include desktop {
+        right: 85%;
+        top: 70%;
+      }
+    }
     @include tablet {
       position: absolute;
       right: 0;
@@ -50,12 +99,15 @@
     }
   }
   &__content {
+    position: relative;
     display: flex;
     flex-direction: column;
+    align-items: center;
     gap: 24px;
     text-align: center;
     margin-bottom: 80px;
     @include tablet {
+      align-items: flex-start;
       max-width: 443px;
       text-align: start;
       gap: 0;
@@ -105,15 +157,25 @@
     }
   }
   &__button {
+    position: relative;
+    display: inline-block;
     color: $color-white;
     font-size: $font-size-body-m;
     font-weight: $font-weight-bold;
     line-height: $line-height-body-m;
     letter-spacing: $letter-spacing-button;
-    transition: color .2s;
+    transition: color 0.2s;
+    &::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -10px;
+
+      width: 100%;
+      border-bottom: 2px solid $color-green;
+    }
     &:hover {
       color: $color-green;
     }
   }
-
 }
